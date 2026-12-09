@@ -1,7 +1,7 @@
 url: $CHAT_SERVER
-status: down
-code: 503
-responseTime: 164
-lastUpdated: 2026-12-09T07:41:17.162Z
+status: up
+code: 200
+responseTime: 337
+lastUpdated: 2026-12-09T07:47:56.997Z
 startTime: 2025-11-14T10:39:51.645Z
 generator: Upptime <https://github.com/upptime/upptime>
