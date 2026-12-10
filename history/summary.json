@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 151,
-    "timeDay": 113,
-    "timeWeek": 91,
-    "timeMonth": 98,
+    "timeDay": 119,
+    "timeWeek": 96,
+    "timeMonth": 97,
     "timeYear": 154,
     "dailyMinutesDown": {}
   },
@@ -24,20 +24,19 @@
     "slug": "verix-ai-login-server-endpoint",
     "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.51%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 238,
-    "timeDay": 245,
+    "timeDay": 290,
     "timeWeek": 245,
-    "timeMonth": 248,
+    "timeMonth": 251,
     "timeYear": 235,
     "dailyMinutesDown": {
       "2026-01-22": 15,
       "2026-03-26": 24,
-      "2026-04-02": 25,
-      "2026-12-09": 7
+      "2026-04-02": 25
     }
   },
   {
@@ -46,15 +45,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "verix-ai-backend-endpoint",
     "status": "up",
-    "uptime": "96.45%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptime": "96.46%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "96.22%",
     "time": 241,
-    "timeDay": 242,
-    "timeWeek": 241,
-    "timeMonth": 237,
+    "timeDay": 284,
+    "timeWeek": 238,
+    "timeMonth": 241,
     "timeYear": 238,
     "dailyMinutesDown": {
       "2025-12-26": 17,
@@ -72,8 +71,7 @@
       "2026-10-24": 1440,
       "2026-10-23": 1440,
       "2026-10-22": 1440,
-      "2026-10-21": 516,
-      "2026-12-09": 7
+      "2026-10-21": 516
     }
   },
   {
@@ -83,18 +81,17 @@
     "slug": "verix-ai-chat-endpoint",
     "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 233,
-    "timeDay": 225,
-    "timeWeek": 219,
-    "timeMonth": 229,
+    "timeDay": 282,
+    "timeWeek": 220,
+    "timeMonth": 233,
     "timeYear": 229,
     "dailyMinutesDown": {
-      "2026-11-04": 6,
-      "2026-12-09": 7
+      "2026-11-04": 6
     }
   },
   {
@@ -104,14 +101,14 @@
     "slug": "verix-ai-etl-endpoint",
     "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 227,
-    "timeDay": 239,
-    "timeWeek": 228,
-    "timeMonth": 243,
+    "time": 228,
+    "timeDay": 273,
+    "timeWeek": 225,
+    "timeMonth": 245,
     "timeYear": 224,
     "dailyMinutesDown": {
       "2026-02-24": 30,
@@ -120,8 +117,7 @@
       "2026-03-27": 61,
       "2026-03-30": 126,
       "2026-03-31": 22,
-      "2026-04-02": 25,
-      "2026-12-09": 7
+      "2026-04-02": 25
     }
   }
 ]
