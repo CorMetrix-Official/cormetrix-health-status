@@ -1,7 +1,7 @@
 url: $BACKEND_SERVER
 status: down
 code: 500
-responseTime: 30
-lastUpdated: 2026-12-29T23:04:31.591Z
+responseTime: 116
+lastUpdated: 2026-12-30T23:04:29.535Z
 startTime: 2025-11-14T10:39:49.677Z
 generator: Upptime <https://github.com/upptime/upptime>
