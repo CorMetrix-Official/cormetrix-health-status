@@ -1,7 +1,7 @@
 url: $ETL_SERVER
 status: down
 code: 500
-responseTime: 307
-lastUpdated: 2026-12-31T23:05:00.249Z
+responseTime: 120
+lastUpdated: 2027-01-01T23:04:45.735Z
 startTime: 2025-11-14T10:39:53.487Z
 generator: Upptime <https://github.com/upptime/upptime>
